@@ -76,3 +76,12 @@
 - 31 أكتوبر 2026: فحص HTTP وcanonical وlang لروابط الخريطة الـ18؛ إصلاح طلب JSON غير المنشور في المدونة العربية؛ اجتاز البناء وفحص SEO لـ18 صفحة واختبارات موافقة التتبع (2/2). أُرسلت الخريطة إلى GSC: Success، 18 صفحة مكتشفة. فهرسة الصفحات ما زالت قيد المعالجة.
 - 31 أكتوبر 2026، الدفعة الثانية: إصلاح قائمة الهاتف في الصفحات العربية، إضافة مسار من المقال إلى Google Play مع توضيح لغة التطبيق في الإنجليزية، تعريب روابط التذييل، وإضافة تاريخ التعديل للمقالات الإنجليزية في sitemap. أُعد حدث نقر للمتجر لا يعمل دون موافقة Analytics ومعرّف GA4. لم يظهر Web stream في GA4، وفحص PageSpeed لم يعطِ نتيجة بسبب 429. تفاصيل الأدلة في `docs/seo-audit-2026-10-31.md`.
 - 31 أكتوبر 2026، بداية خطة محتوى نوفمبر: تحديث مقال الجوع العاطفي بلغتيه مع الحفاظ على الروابط الحالية وإظهار تاريخ التعديل الحقيقي؛ متابعة بياناته في 7 نوفمبر قبل الحكم على الأثر.
+
+
+### 12 December 2026 — existing-content improvements
+
+- Expanded the Arabic guilt-after-eating, emotional-hunger-or-physical-hunger and stress-eating-gentle-pause articles with practical examples, clearer answers and relevant internal links. Updated the two existing English translations. Titles, URLs and original publication dates remain unchanged. Content stays editable through blog/posts.json in the admin panel.
+- Preserved the existing English privacy disclosure in the generator: rebuilding previously removed the already-published Meta/TikTok campaign-measurement section. No new policy claims or tracking were introduced.
+- Validation: build and SEO checks (29 indexable pages); generated internal links and publication package checked before publishing.
+- Measurement hypothesis: clearer answers and internal links may increase relevant non-brand impressions, clicks and onward reading for these three pages. Assess page/query results after deployment; no ranking guarantee.
+- Review: 2 January 2027 for an early check; 9 January for a 28-day post-change comparison against the preceding 28 days. Separate branded queries, language and device; avoid conclusions from tiny samples.
