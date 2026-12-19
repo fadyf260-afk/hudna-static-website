@@ -56,7 +56,9 @@ Edited `blog/posts.json` and rebuilt the two article pages. Content remains edit
 - `npm run check:seo`: passed, 31 indexable pages.
 - `npm run package:pages`: passed.
 - Pre-deployment live sitemap and robots: HTTP 200; all 31 sitemap URLs HTTP 200 with correct HTML language and self canonical. Present hreflang references resolve to existing pages and are reciprocal. No errors found in this audit.
-- Deployment and post-deployment verification will be recorded below after completion.
+- Published commit `ee6ad9d84125bc3b6de424bd8ca36ae4ec380ac0` to main. [GitHub Actions run 50463170646](https://github.com/fadyf260-afk/hudna-static-website/actions/runs/50463170646) completed successfully, including build, SEO checks, packaging and Pages deployment.
+- Post-deployment fetches of both changed articles returned HTTP 200 and confirmed the new target links in live HTML.
+- Non-blocking Actions warning: several v4 actions target deprecated Node 20 and were forced onto Node 24. Deployment succeeded; review supported action versions in a separate maintenance change rather than combining it with editorial work.
 
 ## Measurement and next review
 
