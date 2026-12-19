@@ -85,3 +85,10 @@
 - Validation: build and SEO checks (29 indexable pages); generated internal links and publication package checked before publishing.
 - Measurement hypothesis: clearer answers and internal links may increase relevant non-brand impressions, clicks and onward reading for these three pages. Assess page/query results after deployment; no ranking guarantee.
 - Review: 2 January 2027 for an early check; 9 January for a 28-day post-change comparison against the preceding 28 days. Separate branded queries, language and device; avoid conclusions from tiny samples.
+
+### 19 December 2026 — discovery and measured baseline
+
+- Confirmed two articles already published on 13 and 16 December; deferred additional articles to avoid duplicate weekly output without query evidence. Added contextual incoming links from two relevant older articles, preserving admin editing and existing titles/dates.
+- Search Console: 7 clicks / 292 impressions / 2.4% CTR / position 9.3 for chart dates 25 October–17 December, Web (text). This is not a matched-period growth comparison. Eating-from-boredom is now confirmed indexed; no repeat request needed.
+- Build, SEO checks (31 pages), package and live pre-deployment HTTP/canonical/language/hreflang checks passed. Full evidence, page baseline, limitations and deployment record: [19 December review](seo-review-2026-12-19.md).
+- Next: 26 December mobile and Google Play path; 2 January equal-period 28-day performance review; 9 January full post-change review of the 12 December edits. No new tracking enabled.
